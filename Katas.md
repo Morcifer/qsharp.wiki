@@ -19,7 +19,15 @@ Deconstructing Issue [#1185](https://github.com/microsoft/qsharp/issues/1185):
     - [ ] Task 2.6. Fredkin gate
 
 
-- [ ] [Superposition](https://github.com/microsoft/QuantumKatas/blob/main/Superposition): I started migration already, need to finish the rest of the tasks (note that the current infrastructure doesn’t support solutions without adjoint, so we'll hold off on those alternative solutions until I update that)
+- [ ] [Superposition](https://github.com/microsoft/QuantumKatas/blob/main/Superposition): I started migration already, need to finish the rest of the tasks (note that the current infrastructure doesn’t support solutions without adjoint, so we'll hold off on those alternative solutions until I update that) - ℹ️ Can e found in katas/content/superposition
+    - [x] Task 1.1. Plus state.
+    - [x] Task 1.2. Minus State.
+    - [x] Task 1.3. Superposition of all basis vectors on two qubits.
+    - [x] Task 1.4. Superposition of basis vectors with phase flip.
+    - [x] Task 1.5. Superposition of basis vectors with phases.
+    - [x] Task 1.6. Bell state |\Phi +>
+    - [x] Task 1.7. All Bell states.
+    - [ ] ...
 
 - [ ] [Measurements](https://github.com/microsoft/QuantumKatas/blob/main/Measurements): add as a standalone kata after Multi-Qubit Measurements, testing infra should be similar to that one
 
