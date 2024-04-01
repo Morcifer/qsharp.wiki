@@ -1,6 +1,6 @@
 Deconstructing Issue [#1185](https://github.com/microsoft/qsharp/issues/1185):
 
-[ ] [BasicGates](https://github.com/microsoft/QuantumKatas/blob/main/BasicGates): makes sense to split it, add tasks 1.1-1.7 to the end of the Single-Qubit Gates kata, 1.8-1.10 - to the end of the Multi-Qubit Systems kata, 2.1-2.6 - to Multi-Qubit Gates kata
+- [ ] [BasicGates](https://github.com/microsoft/QuantumKatas/blob/main/BasicGates): makes sense to split it, add tasks 1.1-1.7 to the end of the Single-Qubit Gates kata, 1.8-1.10 - to the end of the Multi-Qubit Systems kata, 2.1-2.6 - to Multi-Qubit Gates kata
     - [ ] Task 1.1. State flip: |0> to |1> and vice versa
     - [ ] Task 1.2. Basis change: |0> to |+> and |1> to |-> (and vice versa)
     - [ ] Task 1.3. Sign flip: |+> to |-> and vice versa.
