@@ -29,12 +29,12 @@ Deconstructing Issue [#1185](https://github.com/microsoft/qsharp/issues/1185):
     - [x] Task 1.7. All Bell states.
     - [ ] ...
 
-- [?] [Measurements](https://github.com/microsoft/QuantumKatas/blob/main/Measurements): add as a standalone kata after Multi-Qubit Measurements, testing infra should be similar to that one. ⚠️ There already is a `katas/content/single_qubit_measurements` and `katas/content/multi_qubit_measurements`, and it's almost certain that they already cover a lot.
+- [ ] [Measurements](https://github.com/microsoft/QuantumKatas/blob/main/Measurements): add as a standalone kata after Multi-Qubit Measurements, testing infra should be similar to that one. ⚠️ There already is a `katas/content/single_qubit_measurements` and `katas/content/multi_qubit_measurements`, and it's almost certain that they already cover a lot.
 
-- [ ] [DistinguishUnitaries](https://github.com/microsoft/QuantumKatas/blob/main/DistinguishUnitaries): add as a standalone kata after Measurements, needs its own infra but should be similar to existing Measurements
+- [ ] BLOCKED? [DistinguishUnitaries](https://github.com/microsoft/QuantumKatas/blob/main/DistinguishUnitaries): add as a standalone kata after Measurements, needs its own infra but should be similar to existing Measurements
 
-- [ ] [Teleportation](https://github.com/microsoft/QuantumKatas/blob/main/Teleportation): add after DistinguishUnitaries
+- [ ] BLOCKED [Teleportation](https://github.com/microsoft/QuantumKatas/blob/main/Teleportation): add after DistinguishUnitaries
 
-- [ ] [SuperdenseCoding](https://github.com/microsoft/QuantumKatas/blob/main/SuperdenseCoding): add after Teleportation
+- [ ] BLOCKED [SuperdenseCoding](https://github.com/microsoft/QuantumKatas/blob/main/SuperdenseCoding): add after Teleportation
 
-- [ ] [MarkingOracles](https://github.com/microsoft/QuantumKatas/blob/main/MarkingOracles): add after existing Oracles kata, see issues https://github.com/microsoft/qsharp/issues/1156 and https://github.com/microsoft/qsharp/issues/1159 for potential extra tasks to be added
+- [ ] BLOCKED [MarkingOracles](https://github.com/microsoft/QuantumKatas/blob/main/MarkingOracles): add after existing Oracles kata, see issues https://github.com/microsoft/qsharp/issues/1156 and https://github.com/microsoft/qsharp/issues/1159 for potential extra tasks to be added
