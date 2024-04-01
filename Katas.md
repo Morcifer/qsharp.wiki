@@ -11,10 +11,10 @@ Deconstructing Issue [#1185](https://github.com/microsoft/qsharp/issues/1185):
     - [ ] Task 1.8. Bell state change - 1
     - [ ] Task 1.9. Bell state change - 2
     - [ ] Task 1.10. Bell state change - 3
-    - [ ] Task 2.1. Two-qubit gate - 1
-    - [ ] Task 2.2. Two-qubit gate - 2
-    - [ ] Task 2.3. Two-qubit gate - 3
-    - [ ] Task 2.4. Two-qubit gate - 4
+    - [ ] **Task 2.1. Two-qubit gate - 1**
+    - [ ] **Task 2.2. Two-qubit gate - 2**
+    - [ ] **Task 2.3. Two-qubit gate - 3**
+    - [ ] **Task 2.4. Two-qubit gate - 4**
     - [x] Task 2.5. Toffoli gate
     - [x] Task 2.6. Fredkin gate
 
